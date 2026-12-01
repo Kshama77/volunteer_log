@@ -1,0 +1,18 @@
+# Compiled Java files
+*.class
+out/
+bin/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local volunteer data (may contain personal information)
+volunteers.txt
